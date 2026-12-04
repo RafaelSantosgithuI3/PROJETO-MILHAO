@@ -14,7 +14,17 @@ export const STAGE_H = 1080;
 
 export const CHAR_SIZE = 560;
 export const NARRATOR_SUIT = "#f28c28";
-export const HELENA_SUIT = "#9b5de5";
+
+/** Dra. Helena: traje roxo, cabelo nos ombros, cílios, sem capacete. */
+export const HELENA = {
+  suitColor: "#6D28D9",
+  suitDetailColor: "#4C1D95",
+  suitAccentColor: "#DDD6FE",
+  hairStyle: "shoulder-length",
+  hairColor: "#2D1B14",
+  eyelashes: true,
+  hasHelmet: false,
+} as const;
 
 export const clamp = {
   extrapolateLeft: "clamp",

@@ -2,7 +2,8 @@ import React from "react";
 import { AbsoluteFill } from "remotion";
 import { Astronaut } from "./components/Astronaut";
 import { BackgroundBase, BackgroundVariant } from "./components/BackgroundBase";
-import { CoffeeMug, IntercomRadio, OxygenTank } from "./components/Props";
+import { BrokenAntenna, CoffeeMug, IntercomRadio, OxygenTank } from "./components/Props";
+import { HELENA } from "./episodio1/helpers";
 
 // Composição TEMPORÁRIA apenas para validar o visual dos componentes.
 
@@ -78,39 +79,36 @@ export const ComponentsPreview: React.FC = () => {
         }}
       >
         <div>
-          <Astronaut suitColor="#f28c28" expression="normal" isTalking isWalking size={400} />
+          <Astronaut suitColor="#f28c28" expression="normal" isTalking isWalking size={360} />
           <Label>normal · fala · anda</Label>
         </div>
         <div>
-          <Astronaut suitColor="#f5f5f5" expression="scared" hasHelmet size={400} />
+          <Astronaut suitColor="#f5f5f5" expression="scared" hasHelmet size={360} />
           <Label>scared · capacete</Label>
         </div>
         <div>
-          <Astronaut suitColor="#3a86ff" expression="sad" isTalking facing="left" size={400} />
+          <Astronaut suitColor="#3a86ff" expression="sad" isTalking facing="left" size={360} />
           <Label>sad · fala · esquerda</Label>
         </div>
         <div>
-          <Astronaut
-            suitColor="#2ec4b6"
-            expression="normal"
-            isWalking
-            hasHelmet
-            facing="left"
-            size={400}
-          />
-          <Label>anda · capacete · esquerda</Label>
+          <Astronaut {...HELENA} expression="normal" facing="left" size={360} />
+          <Label>Dra. Helena</Label>
         </div>
         <div>
-          <IntercomRadio isBlinking size={210} />
+          <IntercomRadio isBlinking size={190} />
           <Label>IntercomRadio</Label>
         </div>
         <div>
-          <CoffeeMug size={210} />
+          <CoffeeMug size={190} />
           <Label>CoffeeMug</Label>
         </div>
         <div>
-          <OxygenTank size={260} />
+          <OxygenTank size={230} />
           <Label>OxygenTank</Label>
+        </div>
+        <div>
+          <BrokenAntenna size={220} />
+          <Label>BrokenAntenna</Label>
         </div>
       </div>
     </AbsoluteFill>

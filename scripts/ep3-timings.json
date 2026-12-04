@@ -1,0 +1,72 @@
+{
+  "episode": "ep3",
+  "voice": "pt-BR-AntonioNeural",
+  "totalDurationSec": 65.55,
+  "segments": [
+    {
+      "text": "Dia 16 em Kepler-9: a energia caiu, e no escuro eu ouvi três respirações na sala.",
+      "startSec": 0.1,
+      "endSec": 6.99
+    },
+    {
+      "text": "O problema é que a nossa base só tem dois tripulantes.",
+      "startSec": 6.94,
+      "endSec": 10.88
+    },
+    {
+      "text": "A bateria zerou de madrugada.",
+      "startSec": 10.88,
+      "endSec": 13.38
+    },
+    {
+      "text": "O ar gelado assobiava pelos dutos, fazendo o metal estalar enquanto a luz vermelha falhava no teto.",
+      "startSec": 13.38,
+      "endSec": 19.91
+    },
+    {
+      "text": "Peguei uma lanterna e atravessei o corredor cheirando a ferro e café frio.",
+      "startSec": 19.9,
+      "endSec": 24.76
+    },
+    {
+      "text": "A Dra. Helena não respondia no rádio, mas passos leves me seguiam de perto.",
+      "startSec": 24.76,
+      "endSec": 30.1
+    },
+    {
+      "text": "Na sala de controle, o monitor biométrico acendeu sozinho com um bipe agudo.",
+      "startSec": 30.1,
+      "endSec": 35.43
+    },
+    {
+      "text": "A tela mostrava os sinais vitais da colônia — e os batimentos estavam completamente errados.",
+      "startSec": 35.42,
+      "endSec": 41.53
+    },
+    {
+      "text": "Tinha dois pulsos com o meu nome: um dentro da sala, outro do lado de fora.",
+      "startSec": 41.54,
+      "endSec": 47.15
+    },
+    {
+      "text": "E o sinal da Dra. Helena marcava zero... há quatro dias.",
+      "startSec": 47.15,
+      "endSec": 51.41
+    },
+    {
+      "text": "O cheiro de café ficou forte atrás do meu pescoço.",
+      "startSec": 51.41,
+      "endSec": 55.17
+    },
+    {
+      "text": "Alguém encostou no meu ombro e sussurrou: não olha pra tela, olha pra janela.",
+      "startSec": 55.17,
+      "endSec": 60.64
+    },
+    {
+      "text": "Se a Helena morreu há quatro dias... quem é que está respirando comigo no...",
+      "startSec": 60.65,
+      "endSec": 65.55
+    }
+  ]
+}

@@ -200,31 +200,33 @@ export const EP1_SCENES: Ep1Scene[] = [
 export const secToFrame = (sec: number, fps: number = EP1_FPS) =>
   Math.round(sec * fps);
 
+export type SceneTiming = Omit<Ep1Scene, "id">;
+
 /** Frame de um beat, relativo ao início da cena (para usar dentro da <Sequence>). */
-export const beatFrame = (scene: Ep1Scene, key: string, fps: number = EP1_FPS) => {
+export const beatFrame = (scene: SceneTiming, key: string, fps: number = EP1_FPS) => {
   const sec = scene.beats[key] ?? (scene.startSec + scene.endSec) / 2;
   return Math.round((sec - scene.startSec) * fps);
 };
 
 /** Segundo absoluto do áudio a partir do frame local da cena. */
-export const absSec = (scene: Ep1Scene, localFrame: number, fps: number = EP1_FPS) =>
+export const absSec = (scene: SceneTiming, localFrame: number, fps: number = EP1_FPS) =>
   scene.startSec + localFrame / fps;
 
 /** O narrador está falando neste frame? */
-export const isTalkingAt = (scene: Ep1Scene, localFrame: number, fps: number = EP1_FPS) => {
+export const isTalkingAt = (scene: SceneTiming, localFrame: number, fps: number = EP1_FPS) => {
   const t = absSec(scene, localFrame, fps);
   return scene.talkingRanges.some(([a, b]) => t >= a && t < b);
 };
 
 /** alertMode efetivo neste frame. */
-export const alertAt = (scene: Ep1Scene, localFrame: number, fps: number = EP1_FPS) =>
+export const alertAt = (scene: SceneTiming, localFrame: number, fps: number = EP1_FPS) =>
   scene.alertFromSec !== undefined
     ? absSec(scene, localFrame, fps) >= scene.alertFromSec
     : scene.alertMode;
 
 /** Cenário efetivo neste frame. */
 export const backgroundAt = (
-  scene: Ep1Scene,
+  scene: SceneTiming,
   localFrame: number,
   fps: number = EP1_FPS,
 ): BackgroundVariant => {

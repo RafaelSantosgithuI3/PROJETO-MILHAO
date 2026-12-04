@@ -3,6 +3,7 @@ import { useCurrentFrame } from "remotion";
 import { OUTLINE, outlineProps, shade } from "./style";
 
 export type AstronautExpression = "normal" | "scared" | "sad";
+export type HairStyle = "short" | "none" | "shoulder-length";
 
 export type AstronautProps = {
   suitColor: string;
@@ -11,6 +12,15 @@ export type AstronautProps = {
   isWalking?: boolean;
   hasHelmet?: boolean;
   facing?: "left" | "right";
+  /** Estilo de cabelo. Padrão: 'short' (narrador). */
+  hairStyle?: HairStyle;
+  hairColor?: string;
+  /** Cílios sutis + sobrancelhas mais finas. */
+  eyelashes?: boolean;
+  /** Cor das pernas/cinto (padrão: suitColor escurecido). */
+  suitDetailColor?: string;
+  /** Cor das faixas claras dos braços (padrão: suitColor clareado). */
+  suitAccentColor?: string;
   /** Altura em px do personagem (largura proporcional). Padrão: 300 */
   size?: number;
   style?: React.CSSProperties;
@@ -25,8 +35,9 @@ const COLLAR = "#b0bec5";
 
 // ---------- Rosto ----------
 
-const Eyebrows: React.FC<{ expression: AstronautExpression }> = ({
+const Eyebrows: React.FC<{ expression: AstronautExpression; thin?: boolean }> = ({
   expression,
+  thin = false,
 }) => {
   const paths: Record<AstronautExpression, [string, string]> = {
     // levemente arqueadas
@@ -38,11 +49,56 @@ const Eyebrows: React.FC<{ expression: AstronautExpression }> = ({
   };
   const [left, right] = paths[expression];
   return (
-    <g fill="none" {...outlineProps} strokeWidth={4.5}>
+    <g fill="none" {...outlineProps} strokeWidth={thin ? 3 : 4.5}>
       <path d={left} />
       <path d={right} />
     </g>
   );
+};
+
+/** Cílios sutis no canto externo dos olhos. */
+const Eyelashes: React.FC = () => (
+  <g fill="none" {...outlineProps} strokeWidth={2.5}>
+    <path d="M80 77 L75 73" />
+    <path d="M81 80 L75 79" />
+    <path d="M120 77 L125 73" />
+    <path d="M119 80 L125 79" />
+  </g>
+);
+
+/** Camada de cabelo atrás da cabeça (só cabelo comprido). */
+const HairBack: React.FC<{ style: HairStyle; color: string }> = ({ style, color }) =>
+  style === "shoulder-length" ? (
+    <path
+      d="M54 84 C 50 42, 72 24, 100 24 C 128 24, 150 42, 146 84 L 152 130 Q 150 140 136 138 L 64 138 Q 50 140 48 130 Z"
+      fill={color}
+      {...outlineProps}
+    />
+  ) : null;
+
+/** Camada de cabelo na frente (franja / mechas). */
+const HairFront: React.FC<{ style: HairStyle; color: string }> = ({ style, color }) => {
+  if (style === "short") {
+    return (
+      <path
+        d="M61 64 C 60 34, 80 28, 100 28 C 120 28, 140 34, 139 64 C 128 50, 112 46, 100 50 C 88 46, 72 50, 61 64 Z"
+        fill={color}
+        {...outlineProps}
+      />
+    );
+  }
+  if (style === "shoulder-length") {
+    return (
+      <g fill={color} {...outlineProps}>
+        {/* topo + franja varrida para o lado (cobre o alto da cabeça) */}
+        <path d="M58 74 C 56 42, 74 26, 100 26 C 126 26, 144 42, 142 74 C 132 56, 120 46, 104 48 C 94 55, 76 60, 58 74 Z" />
+        {/* mechas laterais emoldurando o rosto */}
+        <path d="M58 64 C 50 88, 52 114, 62 130 C 68 114, 68 90, 68 70 Z" />
+        <path d="M142 64 C 150 88, 148 114, 138 130 C 132 114, 132 90, 132 70 Z" />
+      </g>
+    );
+  }
+  return null;
 };
 
 const Mouth: React.FC<{ expression: AstronautExpression; open: boolean }> = ({
@@ -118,6 +174,11 @@ export const Astronaut: React.FC<AstronautProps> = ({
   isWalking = false,
   hasHelmet = false,
   facing = "right",
+  hairStyle = "short",
+  hairColor = HAIR,
+  eyelashes = false,
+  suitDetailColor,
+  suitAccentColor,
   size = 300,
   style,
 }) => {
@@ -133,8 +194,8 @@ export const Astronaut: React.FC<AstronautProps> = ({
   // Fala: alterna boca a cada 4 frames
   const mouthOpen = isTalking && Math.floor(frame / 4) % 2 === 0;
 
-  const suitDark = shade(suitColor, -0.3);
-  const suitLight = shade(suitColor, 0.25);
+  const suitDark = suitDetailColor ?? shade(suitColor, -0.3);
+  const suitLight = suitAccentColor ?? shade(suitColor, 0.25);
 
   const width = (size * 200) / 300;
   const facingTransform = facing === "left" ? "scaleX(-1)" : "";
@@ -308,16 +369,19 @@ export const Astronaut: React.FC<AstronautProps> = ({
             />
           )}
 
+          {/* Cabelo comprido (atrás da cabeça) */}
+          <HairBack style={hairStyle} color={hairColor} />
+
           {/* Cabeça */}
-          <ellipse cx={60} cy={82} rx={7} ry={10} fill={SKIN} {...outlineProps} />
-          <ellipse cx={140} cy={82} rx={7} ry={10} fill={SKIN} {...outlineProps} />
+          {hairStyle !== "shoulder-length" && (
+            <>
+              <ellipse cx={60} cy={82} rx={7} ry={10} fill={SKIN} {...outlineProps} />
+              <ellipse cx={140} cy={82} rx={7} ry={10} fill={SKIN} {...outlineProps} />
+            </>
+          )}
           <ellipse cx={100} cy={76} rx={40} ry={46} fill={SKIN} {...outlineProps} />
-          {/* Cabelo */}
-          <path
-            d="M61 64 C 60 34, 80 28, 100 28 C 120 28, 140 34, 139 64 C 128 50, 112 46, 100 50 C 88 46, 72 50, 61 64 Z"
-            fill={HAIR}
-            {...outlineProps}
-          />
+          {/* Cabelo (frente) */}
+          <HairFront style={hairStyle} color={hairColor} />
 
           {/* Bochechas */}
           <ellipse cx={75} cy={96} rx={7} ry={4} fill="#ff8a80" opacity={0.45} />
@@ -337,7 +401,8 @@ export const Astronaut: React.FC<AstronautProps> = ({
             fill={OUTLINE}
           />
 
-          <Eyebrows expression={expression} />
+          <Eyebrows expression={expression} thin={eyelashes} />
+          {eyelashes && <Eyelashes />}
           <Mouth expression={expression} open={mouthOpen} />
 
           {expression === "scared" && <SweatDrop frame={frame} />}

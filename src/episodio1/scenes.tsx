@@ -7,8 +7,8 @@ import {
   useVideoConfig,
 } from "remotion";
 import { Astronaut } from "../components/Astronaut";
-import { BackgroundBase } from "../components/BackgroundBase";
-import { CoffeeMug, IntercomRadio, OxygenTank } from "../components/Props";
+import { AlertLighting, BackgroundBase } from "../components/BackgroundBase";
+import { CoffeeMug, IntercomRadio } from "../components/Props";
 import {
   alertAt,
   backgroundAt,
@@ -23,7 +23,7 @@ import {
   CHAR_SIZE,
   clamp,
   faceOf,
-  HELENA_SUIT,
+  HELENA,
   moveX,
   NARRATOR_SUIT,
   Placed,
@@ -37,7 +37,7 @@ const FLOOR_CORRIDOR = 1050;
 /** X para o personagem ficar centralizado no palco 1920. */
 const CENTER_X = 960 - CHAR_SIZE / 3;
 
-/** Cenário da cena, respeitando trocas de fundo e alertFromSec do data file. */
+/** Cenário da cena (fundo), respeitando trocas de fundo e alertFromSec do data file. */
 const SceneBackground: React.FC<{ scene: Ep1Scene }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -45,6 +45,19 @@ const SceneBackground: React.FC<{ scene: Ep1Scene }> = ({ scene }) => {
     <BackgroundBase
       variant={backgroundAt(scene, frame, fps)}
       alertMode={alertAt(scene, frame, fps)}
+      separateAlertLayer
+    />
+  );
+};
+
+/** Luz de emergência pulsando POR CIMA do console e dos personagens. */
+const SceneAlert: React.FC<{ scene: Ep1Scene }> = ({ scene }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <AlertLighting
+      variant={backgroundAt(scene, frame, fps)}
+      active={alertAt(scene, frame, fps)}
     />
   );
 };
@@ -54,7 +67,7 @@ const SceneGancho: React.FC<SceneProps> = ({ scene }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const walk: [number, number] = [0, beatFrame(scene, "walkEnd", fps)];
-  const x = moveX(frame, walk, [-420, 380]);
+  const x = moveX(frame, walk, [-420, 560]);
   const noSleep = beatFrame(scene, "noSleep", fps);
   const face = faceOf(x, FLOOR_ROOM);
 
@@ -62,10 +75,7 @@ const SceneGancho: React.FC<SceneProps> = ({ scene }) => {
     <AbsoluteFill>
       <Camera progress={punch(frame, fps, noSleep)} amount={0.45} focusX={face.x} focusY={face.y}>
         <SceneBackground scene={scene} />
-        <Placed x={1330} floorY={FLOOR_ROOM} height={400}>
-          <OxygenTank size={400} level={1} />
-        </Placed>
-        <Badge text="O₂ 100%" at={beatFrame(scene, "oxygen", fps)} x={1240} y={560} color="#69f0ae" />
+        <Badge text="O₂ 100%" at={beatFrame(scene, "oxygen", fps)} x={150} y={520} color="#69f0ae" />
         <Placed x={x} floorY={FLOOR_ROOM} height={CHAR_SIZE}>
           <Astronaut
             suitColor={NARRATOR_SUIT}
@@ -76,6 +86,7 @@ const SceneGancho: React.FC<SceneProps> = ({ scene }) => {
           />
         </Placed>
       </Camera>
+      <SceneAlert scene={scene} />
       <Badge text="DIA 14 · KEPLER-9" at={beatFrame(scene, "title", fps)} x={60} y={110} color="#ffd740" fontSize={64} />
     </AbsoluteFill>
   );
@@ -109,6 +120,7 @@ const ScenePerrengue: React.FC<SceneProps> = ({ scene }) => {
           />
         </Placed>
       </Camera>
+      <SceneAlert scene={scene} />
       <Badge text="ANTENAS: OFFLINE" at={beatFrame(scene, "antennas", fps)} x={1180} y={170} color="#ff5252" textColor="#ffffff" />
       <Badge text="-80 °C" at={beatFrame(scene, "temperature", fps)} x={1180} y={300} color="#40c4ff" rotate={2} />
       <Badge text="RADIAÇÃO: 10 MIN" at={beatFrame(scene, "radiation", fps)} x={1180} y={430} color="#ffd740" />
@@ -117,7 +129,7 @@ const ScenePerrengue: React.FC<SceneProps> = ({ scene }) => {
 };
 
 // ---------------- 3. A Virada (23 – 34.9s) ----------------
-const RADIO_WALL = { x: 170, y: 440, size: 300 };
+const RADIO_WALL = { x: 180, y: 340, size: 240 };
 
 const SceneVirada: React.FC<SceneProps> = ({ scene }) => {
   const frame = useCurrentFrame();
@@ -150,7 +162,7 @@ const SceneVirada: React.FC<SceneProps> = ({ scene }) => {
           >
             <IntercomRadio isBlinking={ringing} size={RADIO_WALL.size} />
           </div>
-          <Badge text="COMPORTA EXTERNA" at={ring} x={110} y={360} fontSize={36} rotate={-2} />
+          <Badge text="COMPORTA EXTERNA" at={ring} x={120} y={290} fontSize={30} rotate={-2} />
           <Placed x={x} floorY={FLOOR_ROOM} height={CHAR_SIZE}>
             <Astronaut
               suitColor={NARRATOR_SUIT}
@@ -162,6 +174,7 @@ const SceneVirada: React.FC<SceneProps> = ({ scene }) => {
           </Placed>
         </Camera>
       </Camera>
+      <SceneAlert scene={scene} />
       <Badge text="03:00" at={beatFrame(scene, "threeAM", fps)} x={1640} y={110} color="#1a1a1a" textColor="#ff5252" fontSize={72} rotate={3} />
     </AbsoluteFill>
   );
@@ -202,7 +215,7 @@ const SceneTerror: React.FC<SceneProps> = ({ scene }) => {
             <SceneBackground scene={scene} />
           </AbsoluteFill>
           <Placed x={helenaX} floorY={FLOOR_ROOM} height={CHAR_SIZE}>
-            <Astronaut suitColor={HELENA_SUIT} expression="normal" hasHelmet={false} isTalking={false} size={CHAR_SIZE} />
+            <Astronaut {...HELENA} expression="normal" isTalking={false} size={CHAR_SIZE} />
           </Placed>
           {/* Café na mão da Helena */}
           <Placed x={helenaX + 225} floorY={FLOOR_ROOM - 140} height={170}>
@@ -220,6 +233,7 @@ const SceneTerror: React.FC<SceneProps> = ({ scene }) => {
           </Placed>
         </Camera>
       </Camera>
+      <SceneAlert scene={scene} />
     </AbsoluteFill>
   );
 };
@@ -265,6 +279,7 @@ const SceneLoop: React.FC<SceneProps> = ({ scene }) => {
           />
         </Placed>
       </Camera>
+      <SceneAlert scene={scene} />
     </AbsoluteFill>
   );
 };

@@ -1,0 +1,839 @@
+{
+  "episode": "ep2",
+  "voiceId": "CwhRBWXzGAHq8TQ4Fs17",
+  "model": "eleven_v3",
+  "firstWordStartSec": 0.0,
+  "totalDurationSec": 70.73,
+  "segments": [
+    {
+      "text": "Tem",
+      "startSec": 0.0,
+      "endSec": 0.16
+    },
+    {
+      "text": "pegadas",
+      "startSec": 0.22,
+      "endSec": 0.72
+    },
+    {
+      "text": "frescas",
+      "startSec": 0.78,
+      "endSec": 1.28
+    },
+    {
+      "text": "no",
+      "startSec": 1.33,
+      "endSec": 1.44
+    },
+    {
+      "text": "corredor",
+      "startSec": 1.48,
+      "endSec": 1.84
+    },
+    {
+      "text": "de",
+      "startSec": 1.89,
+      "endSec": 2.0
+    },
+    {
+      "text": "Kepler-9...",
+      "startSec": 2.07,
+      "endSec": 3.52
+    },
+    {
+      "text": "e",
+      "startSec": 3.56,
+      "endSec": 3.6
+    },
+    {
+      "text": "nenhuma",
+      "startSec": 3.64,
+      "endSec": 4.16
+    },
+    {
+      "text": "bota",
+      "startSec": 4.2,
+      "endSec": 4.48
+    },
+    {
+      "text": "da",
+      "startSec": 4.53,
+      "endSec": 4.64
+    },
+    {
+      "text": "base",
+      "startSec": 4.7,
+      "endSec": 4.96
+    },
+    {
+      "text": "está",
+      "startSec": 5.01,
+      "endSec": 5.2
+    },
+    {
+      "text": "suja.",
+      "startSec": 5.28,
+      "endSec": 5.68
+    },
+    {
+      "text": "O",
+      "startSec": 6.87,
+      "endSec": 6.88
+    },
+    {
+      "text": "ar",
+      "startSec": 6.99,
+      "endSec": 7.2
+    },
+    {
+      "text": "cheira",
+      "startSec": 7.26,
+      "endSec": 7.6
+    },
+    {
+      "text": "a",
+      "startSec": 7.68,
+      "endSec": 7.76
+    },
+    {
+      "text": "ozônio",
+      "startSec": 7.89,
+      "endSec": 8.4
+    },
+    {
+      "text": "—",
+      "startSec": 8.56,
+      "endSec": 8.72
+    },
+    {
+      "text": "mesmo",
+      "startSec": 8.79,
+      "endSec": 9.12
+    },
+    {
+      "text": "com",
+      "startSec": 9.16,
+      "endSec": 9.28
+    },
+    {
+      "text": "a",
+      "startSec": 9.36,
+      "endSec": 9.44
+    },
+    {
+      "text": "comporta",
+      "startSec": 9.5,
+      "endSec": 10.0
+    },
+    {
+      "text": "trancada",
+      "startSec": 10.03,
+      "endSec": 10.4
+    },
+    {
+      "text": "por",
+      "startSec": 10.44,
+      "endSec": 10.56
+    },
+    {
+      "text": "senha.",
+      "startSec": 10.63,
+      "endSec": 11.44
+    },
+    {
+      "text": "Sem",
+      "startSec": 12.22,
+      "endSec": 12.4
+    },
+    {
+      "text": "antenas,",
+      "startSec": 12.44,
+      "endSec": 12.96
+    },
+    {
+      "text": "estamos",
+      "startSec": 13.05,
+      "endSec": 13.68
+    },
+    {
+      "text": "isolados.",
+      "startSec": 13.74,
+      "endSec": 14.84
+    },
+    {
+      "text": "A",
+      "startSec": 15.06,
+      "endSec": 15.28
+    },
+    {
+      "text": "tempestade",
+      "startSec": 15.32,
+      "endSec": 15.92
+    },
+    {
+      "text": "faz",
+      "startSec": 16.0,
+      "endSec": 16.24
+    },
+    {
+      "text": "o",
+      "startSec": 16.28,
+      "endSec": 16.32
+    },
+    {
+      "text": "casco",
+      "startSec": 16.4,
+      "endSec": 16.72
+    },
+    {
+      "text": "metálico",
+      "startSec": 16.78,
+      "endSec": 17.28
+    },
+    {
+      "text": "estalar,",
+      "startSec": 17.32,
+      "endSec": 18.08
+    },
+    {
+      "text": "a",
+      "startSec": 18.12,
+      "endSec": 18.16
+    },
+    {
+      "text": "poeira",
+      "startSec": 18.24,
+      "endSec": 18.64
+    },
+    {
+      "text": "enterrou",
+      "startSec": 18.68,
+      "endSec": 19.04
+    },
+    {
+      "text": "os",
+      "startSec": 19.09,
+      "endSec": 19.2
+    },
+    {
+      "text": "painéis",
+      "startSec": 19.25,
+      "endSec": 19.6
+    },
+    {
+      "text": "solares...",
+      "startSec": 19.64,
+      "endSec": 20.56
+    },
+    {
+      "text": "e",
+      "startSec": 20.6,
+      "endSec": 20.64
+    },
+    {
+      "text": "a",
+      "startSec": 20.68,
+      "endSec": 20.72
+    },
+    {
+      "text": "bateria",
+      "startSec": 20.76,
+      "endSec": 21.2
+    },
+    {
+      "text": "caiu",
+      "startSec": 21.28,
+      "endSec": 21.68
+    },
+    {
+      "text": "pra",
+      "startSec": 21.72,
+      "endSec": 21.84
+    },
+    {
+      "text": "vinte",
+      "startSec": 21.92,
+      "endSec": 22.16
+    },
+    {
+      "text": "por",
+      "startSec": 22.22,
+      "endSec": 22.4
+    },
+    {
+      "text": "cento!",
+      "startSec": 22.46,
+      "endSec": 22.88
+    },
+    {
+      "text": "A",
+      "startSec": 23.32,
+      "endSec": 23.76
+    },
+    {
+      "text": "luz",
+      "startSec": 23.82,
+      "endSec": 24.0
+    },
+    {
+      "text": "de",
+      "startSec": 24.03,
+      "endSec": 24.08
+    },
+    {
+      "text": "emergência",
+      "startSec": 24.13,
+      "endSec": 24.64
+    },
+    {
+      "text": "falhava",
+      "startSec": 24.7,
+      "endSec": 25.12
+    },
+    {
+      "text": "no",
+      "startSec": 25.15,
+      "endSec": 25.2
+    },
+    {
+      "text": "corredor",
+      "startSec": 25.24,
+      "endSec": 25.68
+    },
+    {
+      "text": "quando,",
+      "startSec": 25.74,
+      "endSec": 26.2
+    },
+    {
+      "text": "às",
+      "startSec": 26.24,
+      "endSec": 26.32
+    },
+    {
+      "text": "quatro",
+      "startSec": 26.37,
+      "endSec": 26.72
+    },
+    {
+      "text": "da",
+      "startSec": 26.77,
+      "endSec": 26.88
+    },
+    {
+      "text": "manhã,",
+      "startSec": 26.94,
+      "endSec": 27.52
+    },
+    {
+      "text": "um",
+      "startSec": 27.55,
+      "endSec": 27.6
+    },
+    {
+      "text": "clique",
+      "startSec": 27.67,
+      "endSec": 28.08
+    },
+    {
+      "text": "seco",
+      "startSec": 28.19,
+      "endSec": 28.64
+    },
+    {
+      "text": "ecoou.",
+      "startSec": 28.74,
+      "endSec": 29.28
+    },
+    {
+      "text": "O",
+      "startSec": 30.28,
+      "endSec": 30.4
+    },
+    {
+      "text": "sensor",
+      "startSec": 30.43,
+      "endSec": 30.64
+    },
+    {
+      "text": "registrou",
+      "startSec": 30.7,
+      "endSec": 31.2
+    },
+    {
+      "text": "a",
+      "startSec": 31.24,
+      "endSec": 31.28
+    },
+    {
+      "text": "comporta",
+      "startSec": 31.34,
+      "endSec": 31.76
+    },
+    {
+      "text": "externa",
+      "startSec": 31.84,
+      "endSec": 32.4
+    },
+    {
+      "text": "abrindo...",
+      "startSec": 32.43,
+      "endSec": 33.2
+    },
+    {
+      "text": "por",
+      "startSec": 33.24,
+      "endSec": 33.36
+    },
+    {
+      "text": "três",
+      "startSec": 33.44,
+      "endSec": 33.76
+    },
+    {
+      "text": "segundos.",
+      "startSec": 33.83,
+      "endSec": 34.48
+    },
+    {
+      "text": "Puxei",
+      "startSec": 34.92,
+      "endSec": 35.6
+    },
+    {
+      "text": "a",
+      "startSec": 35.64,
+      "endSec": 35.68
+    },
+    {
+      "text": "gravação",
+      "startSec": 35.71,
+      "endSec": 36.16
+    },
+    {
+      "text": "com",
+      "startSec": 36.2,
+      "endSec": 36.32
+    },
+    {
+      "text": "a",
+      "startSec": 36.36,
+      "endSec": 36.4
+    },
+    {
+      "text": "Dra.",
+      "startSec": 36.46,
+      "endSec": 36.88
+    },
+    {
+      "text": "Helena.",
+      "startSec": 36.94,
+      "endSec": 37.36
+    },
+    {
+      "text": "No",
+      "startSec": 37.55,
+      "endSec": 37.92
+    },
+    {
+      "text": "meio",
+      "startSec": 37.97,
+      "endSec": 38.16
+    },
+    {
+      "text": "da",
+      "startSec": 38.19,
+      "endSec": 38.24
+    },
+    {
+      "text": "névoa",
+      "startSec": 38.35,
+      "endSec": 38.72
+    },
+    {
+      "text": "vermelha,",
+      "startSec": 38.78,
+      "endSec": 39.36
+    },
+    {
+      "text": "tinha",
+      "startSec": 39.39,
+      "endSec": 39.52
+    },
+    {
+      "text": "alguém",
+      "startSec": 39.57,
+      "endSec": 39.76
+    },
+    {
+      "text": "parado",
+      "startSec": 39.82,
+      "endSec": 40.24
+    },
+    {
+      "text": "diante",
+      "startSec": 40.32,
+      "endSec": 40.72
+    },
+    {
+      "text": "da",
+      "startSec": 40.75,
+      "endSec": 40.8
+    },
+    {
+      "text": "câmera",
+      "startSec": 40.88,
+      "endSec": 41.28
+    },
+    {
+      "text": "—",
+      "startSec": 41.4,
+      "endSec": 41.52
+    },
+    {
+      "text": "sem",
+      "startSec": 41.58,
+      "endSec": 41.76
+    },
+    {
+      "text": "capacete",
+      "startSec": 41.83,
+      "endSec": 42.4
+    },
+    {
+      "text": "—",
+      "startSec": 42.52,
+      "endSec": 42.64
+    },
+    {
+      "text": "acenando",
+      "startSec": 42.72,
+      "endSec": 43.2
+    },
+    {
+      "text": "devagar",
+      "startSec": 43.26,
+      "endSec": 43.76
+    },
+    {
+      "text": "pra",
+      "startSec": 43.82,
+      "endSec": 44.0
+    },
+    {
+      "text": "lente.",
+      "startSec": 44.04,
+      "endSec": 44.48
+    },
+    {
+      "text": "Dei",
+      "startSec": 45.35,
+      "endSec": 45.44
+    },
+    {
+      "text": "zoom",
+      "startSec": 45.49,
+      "endSec": 45.68
+    },
+    {
+      "text": "na",
+      "startSec": 45.71,
+      "endSec": 45.76
+    },
+    {
+      "text": "tela...",
+      "startSec": 45.87,
+      "endSec": 46.64
+    },
+    {
+      "text": "e",
+      "startSec": 46.68,
+      "endSec": 46.72
+    },
+    {
+      "text": "congelei.",
+      "startSec": 46.78,
+      "endSec": 47.88
+    },
+    {
+      "text": "Era",
+      "startSec": 48.01,
+      "endSec": 48.4
+    },
+    {
+      "text": "eu",
+      "startSec": 48.45,
+      "endSec": 48.56
+    },
+    {
+      "text": "mesmo!",
+      "startSec": 48.64,
+      "endSec": 49.12
+    },
+    {
+      "text": "Sorrindo",
+      "startSec": 49.4,
+      "endSec": 49.92
+    },
+    {
+      "text": "calmo",
+      "startSec": 50.02,
+      "endSec": 50.4
+    },
+    {
+      "text": "e",
+      "startSec": 50.44,
+      "endSec": 50.48
+    },
+    {
+      "text": "segurando",
+      "startSec": 50.54,
+      "endSec": 50.96
+    },
+    {
+      "text": "a",
+      "startSec": 51.0,
+      "endSec": 51.04
+    },
+    {
+      "text": "caneca",
+      "startSec": 51.08,
+      "endSec": 51.44
+    },
+    {
+      "text": "de",
+      "startSec": 51.47,
+      "endSec": 51.52
+    },
+    {
+      "text": "café",
+      "startSec": 51.6,
+      "endSec": 51.92
+    },
+    {
+      "text": "da",
+      "startSec": 51.95,
+      "endSec": 52.0
+    },
+    {
+      "text": "Helena.",
+      "startSec": 52.07,
+      "endSec": 52.56
+    },
+    {
+      "text": "No",
+      "startSec": 53.43,
+      "endSec": 53.44
+    },
+    {
+      "text": "reflexo",
+      "startSec": 53.5,
+      "endSec": 53.92
+    },
+    {
+      "text": "escuro",
+      "startSec": 53.98,
+      "endSec": 54.32
+    },
+    {
+      "text": "do",
+      "startSec": 54.35,
+      "endSec": 54.4
+    },
+    {
+      "text": "monitor,",
+      "startSec": 54.46,
+      "endSec": 55.04
+    },
+    {
+      "text": "percebi",
+      "startSec": 55.09,
+      "endSec": 55.44
+    },
+    {
+      "text": "que",
+      "startSec": 55.48,
+      "endSec": 55.6
+    },
+    {
+      "text": "a",
+      "startSec": 55.64,
+      "endSec": 55.68
+    },
+    {
+      "text": "Helena",
+      "startSec": 55.73,
+      "endSec": 56.0
+    },
+    {
+      "text": "não",
+      "startSec": 56.06,
+      "endSec": 56.24
+    },
+    {
+      "text": "olhava",
+      "startSec": 56.29,
+      "endSec": 56.72
+    },
+    {
+      "text": "pro",
+      "startSec": 56.76,
+      "endSec": 56.88
+    },
+    {
+      "text": "vídeo...",
+      "startSec": 56.95,
+      "endSec": 57.6
+    },
+    {
+      "text": "ela",
+      "startSec": 57.64,
+      "endSec": 57.76
+    },
+    {
+      "text": "encarava",
+      "startSec": 57.8,
+      "endSec": 58.24
+    },
+    {
+      "text": "a",
+      "startSec": 58.28,
+      "endSec": 58.32
+    },
+    {
+      "text": "mim.",
+      "startSec": 58.4,
+      "endSec": 58.96
+    },
+    {
+      "text": "E",
+      "startSec": 59.35,
+      "endSec": 59.37
+    },
+    {
+      "text": "sussurrou:",
+      "startSec": 59.41,
+      "endSec": 59.93
+    },
+    {
+      "text": "você",
+      "startSec": 60.15,
+      "endSec": 61.05
+    },
+    {
+      "text": "nunca",
+      "startSec": 61.12,
+      "endSec": 61.45
+    },
+    {
+      "text": "voltou",
+      "startSec": 61.51,
+      "endSec": 61.85
+    },
+    {
+      "text": "da",
+      "startSec": 61.9,
+      "endSec": 62.01
+    },
+    {
+      "text": "última",
+      "startSec": 62.07,
+      "endSec": 62.41
+    },
+    {
+      "text": "caminhada.",
+      "startSec": 62.45,
+      "endSec": 63.53
+    },
+    {
+      "text": "Toquei",
+      "startSec": 64.15,
+      "endSec": 64.41
+    },
+    {
+      "text": "meu",
+      "startSec": 64.43,
+      "endSec": 64.49
+    },
+    {
+      "text": "capacete",
+      "startSec": 64.56,
+      "endSec": 65.21
+    },
+    {
+      "text": "e",
+      "startSec": 65.25,
+      "endSec": 65.29
+    },
+    {
+      "text": "senti",
+      "startSec": 65.34,
+      "endSec": 65.61
+    },
+    {
+      "text": "o",
+      "startSec": 65.65,
+      "endSec": 65.69
+    },
+    {
+      "text": "visor",
+      "startSec": 65.75,
+      "endSec": 66.09
+    },
+    {
+      "text": "rachado.",
+      "startSec": 66.13,
+      "endSec": 66.73
+    },
+    {
+      "text": "Se",
+      "startSec": 66.97,
+      "endSec": 67.45
+    },
+    {
+      "text": "aquele",
+      "startSec": 67.5,
+      "endSec": 67.77
+    },
+    {
+      "text": "lá",
+      "startSec": 67.82,
+      "endSec": 67.93
+    },
+    {
+      "text": "fora",
+      "startSec": 67.99,
+      "endSec": 68.25
+    },
+    {
+      "text": "sou",
+      "startSec": 68.31,
+      "endSec": 68.49
+    },
+    {
+      "text": "eu...",
+      "startSec": 68.57,
+      "endSec": 69.13
+    },
+    {
+      "text": "quem",
+      "startSec": 69.16,
+      "endSec": 69.29
+    },
+    {
+      "text": "está",
+      "startSec": 69.34,
+      "endSec": 69.53
+    },
+    {
+      "text": "gravando",
+      "startSec": 69.59,
+      "endSec": 70.17
+    },
+    {
+      "text": "o...",
+      "startSec": 70.33,
+      "endSec": 70.73
+    }
+  ]
+}

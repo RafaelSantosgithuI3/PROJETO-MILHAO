@@ -1,6 +1,6 @@
 import React from "react";
 import { spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { Ep1Scene, SubtitleCue } from "../data/ep1Scenes";
+import { SceneTiming, SubtitleCue } from "../data/ep1Scenes";
 
 const MAX_CHUNK = 48;
 
@@ -21,7 +21,7 @@ const splitLong = (sentence: string): string[] => {
   ];
 };
 
-const autoCues = (scene: Ep1Scene, text: string): SubtitleCue[] => {
+const autoCues = (scene: SceneTiming, text: string): SubtitleCue[] => {
   const chunks = text
     .split(/(?<=[.!?…])\s+/)
     .flatMap(splitLong)
@@ -37,7 +37,7 @@ const autoCues = (scene: Ep1Scene, text: string): SubtitleCue[] => {
   });
 };
 
-export const buildCues = (scenes: Ep1Scene[]): SubtitleCue[] =>
+export const buildCues = (scenes: SceneTiming[]): SubtitleCue[] =>
   scenes.flatMap((scene) =>
     typeof scene.subtitle === "string"
       ? autoCues(scene, scene.subtitle)
